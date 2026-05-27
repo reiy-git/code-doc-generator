@@ -1,0 +1,10 @@
+
+* {
+  font-family: "Akt", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Akt:wght@100..900&display=swap');
